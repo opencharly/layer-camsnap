@@ -43,7 +43,7 @@ camsnap snapshot <camera-url> out.jpg
 
 - `charly.yml` — the candy manifest: the `camsnap:` candy entity (a `go install`
   `run:` step plus `check:` assertions) and the embedded `camsnap-skill:` entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
